@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="hero">
+        <div class="home">
+            <h1>Home</h1>
+            <div class="back">
+                <h2 id="blue">0</h2>
+            </div>
+            <div class="adding">
+                <button class="plus1" onclick="blue1()">+1</button>
+                <button class="plus1" onclick="blue2()">+2</button>
+                <button class="plus1" onclick="blue3()">+3</button>
+            </div>
+        </div>
+
+        <div class="guest">
+            <h1>Guest</h1>
+            <div class="back">
+                <h2 id="red">0</h2>
+            </div>
+            <div class="adding">
+                <button class="plus" onclick="red1()">+1</button>
+                <button class="plus" onclick="red2()">+2</button>
+                <button class="plus" onclick="red3()">+3</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="reset-container">
+        <button class="reset" onclick="resetCounts()">Reset</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
